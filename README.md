@@ -58,6 +58,10 @@
   </a>
 </p>
 
+<p align="center"> 
+  <img src="https://komarev.com/ghpvc/?username=kkelesyusuf23&label=Profile%20Views&color=0e75b6&style=flat" alt="kkelesyusuf23" /> 
+</p>
+
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:21262d,50:161b22,100:0d1117&height=120&section=footer" width="100%" alt="Footer" />
 </div>
